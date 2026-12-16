@@ -5,6 +5,18 @@
 
 Adds multipart support (SOAP with Attachments) to [Savon](https://github.com/savonrb/savon).
 
+> **Note:** Savon handles multipart responses (SOAP with Attachments)
+> itself since version 2.13.0. `response.attachments` works in Savon
+> 2.13.0 and later, and in the Savon 3.0 release candidates, with no
+> extra gem. The only thing this gem still adds is XOP/MTOM support: it
+> replaces `xop:Include` references in the response XML with the
+> base64-encoded attachment content.
+>
+> This gem requires Savon 2 and does not install with Savon 3. If you use
+> Savon 3 and need XOP, see Savon's
+> [Known limitations](https://github.com/savonrb/savon#known-limitations)
+> and please open an issue on [Savon](https://github.com/savonrb/savon).
+
 Installation
 ------------
 
